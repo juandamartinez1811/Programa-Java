@@ -1,4 +1,4 @@
-package src.modelo;
+package modelo;
 
 public class Administrador {
     private int id;

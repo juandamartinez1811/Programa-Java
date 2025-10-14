@@ -1,0 +1,10 @@
+# Ignorar archivos compilados
+bin/
+*.class
+
+# Ignorar configuraciones del sistema
+*.log
+*.DS_Store
+
+# Ignorar archivos de entorno
+*.env
